@@ -1,0 +1,53 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,13:51:53.731,Flicker 3,LG,10.586000s,1060,461,0.434906,720.222534,2340.251221,0.307754,0,25
+2,13:52:04.817,Flicker 4,LG,9.018001s,903,438,0.485050,721.233276,1993.632202,0.361768,0,24
+3,13:52:20.032,Flicker 5,LG,13.249001s,1326,447,0.337104,720.035828,2927.516357,0.245954,0,23
+4,13:52:32.363,Flicker 3,LG,10.568001s,1058,492,0.465028,720.195557,2335.835693,0.308325,0,21
+5,13:52:41.950,Flicker 4,LG,7.826000s,784,512,0.653061,720.461670,1730.908325,0.416233,0,24
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+LG,5131,2350,3602.196289,11328.856445,
+
+Kills:,5
+Deaths:,0
+Fight Time:,51.247002
+Time Remaining:,0.0
+Avg TTK:,11.995968
+Damage Done:,3602.196289
+Total Overshots:,117
+Damage Taken:,0.0
+Hit Count:,2350
+Miss Count:,2781
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,72708.921875
+Scenario:,Ground Tracking
+Hash:,14f3d1c69a59517931368a4e682fd369
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,13:51:42.199
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,0.6
+Crosshair Color:,010101FF
+Resolution:,2560x1440
+Avg FPS:,373.69223
+Resolution Scale:,100.0

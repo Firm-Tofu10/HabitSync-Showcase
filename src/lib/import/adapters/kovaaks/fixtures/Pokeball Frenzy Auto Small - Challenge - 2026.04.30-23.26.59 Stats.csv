@@ -1,0 +1,87 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,23:26:30.416,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+2,23:26:31.165,Regenerating Pokeball,Poke-Drill,0.047000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+3,23:26:31.918,Regenerating Pokeball,Poke-Drill,0.059000s,7,7,1.000000,1.400000,1.400000,1.000000,0,6
+4,23:26:32.736,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+5,23:26:33.473,Regenerating Pokeball,Poke-Drill,0.047000s,6,6,1.000000,1.200000,1.200000,1.000000,0,9
+6,23:26:34.185,Regenerating Pokeball,Poke-Drill,0.097000s,11,11,1.000000,2.200000,2.200000,1.000000,0,3
+7,23:26:35.496,Regenerating Pokeball,Poke-Drill,0.428000s,25,12,0.480000,2.400000,5.000000,0.480000,0,4
+8,23:26:36.268,Regenerating Pokeball,Poke-Drill,0.050000s,6,6,1.000000,1.200000,1.200000,1.000000,0,10
+9,23:26:36.914,Regenerating Pokeball,Poke-Drill,0.059000s,7,7,1.000000,1.400000,1.400000,1.000000,0,6
+10,23:26:37.675,Regenerating Pokeball,Poke-Drill,0.099000s,11,11,1.000000,2.200000,2.200000,1.000000,0,1
+11,23:26:38.134,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+12,23:26:38.768,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,8
+13,23:26:39.516,Regenerating Pokeball,Poke-Drill,0.059000s,7,7,1.000000,1.400000,1.400000,1.000000,0,6
+14,23:26:40.278,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,10
+15,23:26:40.884,Regenerating Pokeball,Poke-Drill,0.087000s,10,10,1.000000,2.000000,2.000000,1.000000,0,3
+16,23:26:41.806,Regenerating Pokeball,Poke-Drill,0.099000s,11,11,1.000000,2.200000,2.200000,1.000000,0,4
+17,23:26:42.625,Regenerating Pokeball,Poke-Drill,0.066000s,8,8,1.000000,1.600000,1.600000,1.000000,0,6
+18,23:26:43.555,Regenerating Pokeball,Poke-Drill,0.058000s,7,7,1.000000,1.400000,1.400000,1.000000,0,10
+19,23:26:44.328,Regenerating Pokeball,Poke-Drill,0.057000s,7,7,1.000000,1.400000,1.400000,1.000000,0,7
+20,23:26:44.995,Regenerating Pokeball,Poke-Drill,0.087000s,10,10,1.000000,2.000000,2.000000,1.000000,0,3
+21,23:26:45.824,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+22,23:26:46.446,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+23,23:26:47.120,Regenerating Pokeball,Poke-Drill,0.047000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+24,23:26:47.847,Regenerating Pokeball,Poke-Drill,0.047000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+25,23:26:48.681,Regenerating Pokeball,Poke-Drill,0.057000s,7,7,1.000000,1.400000,1.400000,1.000000,0,12
+26,23:26:49.571,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,7
+27,23:26:50.130,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+28,23:26:50.813,Regenerating Pokeball,Poke-Drill,0.069000s,8,8,1.000000,1.600000,1.600000,1.000000,0,5
+29,23:26:51.551,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+30,23:26:52.306,Regenerating Pokeball,Poke-Drill,0.059000s,7,7,1.000000,1.400000,1.400000,1.000000,0,5
+31,23:26:53.226,Regenerating Pokeball,Poke-Drill,0.086000s,10,10,1.000000,2.000000,2.000000,1.000000,0,7
+32,23:26:53.834,Regenerating Pokeball,Poke-Drill,0.070000s,8,8,1.000000,1.600000,1.600000,1.000000,0,7
+33,23:26:54.446,Regenerating Pokeball,Poke-Drill,0.050000s,6,6,1.000000,1.200000,1.200000,1.000000,0,9
+34,23:26:55.157,Regenerating Pokeball,Poke-Drill,0.047000s,6,6,1.000000,1.200000,1.200000,1.000000,0,7
+35,23:26:55.988,Regenerating Pokeball,Poke-Drill,0.067000s,8,8,1.000000,1.600000,1.600000,1.000000,0,3
+36,23:26:57.214,Regenerating Pokeball,Poke-Drill,0.800000s,16,16,1.000000,3.200001,3.200001,1.000000,0,4
+37,23:26:57.930,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+38,23:26:58.610,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+39,23:26:59.332,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Poke-Drill,305,292,58.40015,61.00016,
+
+Kills:,39
+Deaths:,0
+Fight Time:,3.428
+Time Remaining:,0.0
+Avg TTK:,0.767989
+Damage Done:,58.40015
+Total Overshots:,234
+Damage Taken:,0.0
+Hit Count:,292
+Miss Count:,13
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,39.0
+Scenario:,Pokeball Frenzy Auto Small
+Hash:,1556a65450b99f19a2a4708a14c34969
+Game Version:,3.9.0.2026-04-27-18-43-07-15870d84c21e
+Challenge Start:,23:26:29.433
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,419.944763
+Resolution Scale:,100.0

@@ -1,0 +1,55 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,21:28:51.132,air1_close_long,Track Master 100,21.048000s,2106,1000,0.474834,1000.000000,2106.000000,0.474834,0,25
+2,21:29:18.444,air1_far_long,Track Master 100,27.062002s,2504,1000,0.399361,1000.000000,2504.000000,0.399361,0,23
+3,21:29:49.929,air_close_short,Track Master 100,29.278002s,2929,1000,0.341413,1000.000000,2929.000000,0.341413,0,25
+4,21:30:25.144,air1_far_short,Track Master 100,35.022003s,3326,1000,0.300661,1000.000000,3326.000000,0.300661,0,17
+5,21:31:00.531,air1F_close_long,Track Master 100,32.731003s,3233,1000,0.309310,1000.000000,3233.000000,0.309310,0,23
+6,21:31:32.629,air1F_far_long,Track Master 100,29.819002s,2983,1000,0.335233,1000.000000,2983.000000,0.335233,0,25
+7,21:32:07.956,air1F_close_short,Track Master 100,32.974003s,3231,1000,0.309502,1000.000000,3231.000000,0.309502,0,21
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,22259,7572,7572.0,22259.0,
+
+Kills:,7
+Deaths:,0
+Fight Time:,207.934006
+Time Remaining:,0.0
+Avg TTK:,34.282894
+Damage Done:,7572.0
+Total Overshots:,159
+Damage Taken:,0.0
+Hit Count:,7572
+Miss Count:,14687
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,213691.078125
+MBS Points:,57.728271
+Score:,57.728271
+Scenario:,Air Dodge
+Hash:,5ddd76a87fe959748ace46130e696c77
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,21:28:29.406
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,404.287415
+Resolution Scale:,100.0

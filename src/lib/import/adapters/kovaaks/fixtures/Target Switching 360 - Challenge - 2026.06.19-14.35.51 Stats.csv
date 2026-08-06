@@ -1,0 +1,111 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,14:28:36.148,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.400000s,230,223,0.969565,203.000000,210.000000,0.966667,0,56
+2,14:28:37.184,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.477000s,274,226,0.824818,207.000000,250.000000,0.828000,0,89
+3,14:28:38.622,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.617000s,351,221,0.629630,202.000000,320.000000,0.631250,0,89
+4,14:28:39.867,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.678000s,384,219,0.570312,202.000000,350.000000,0.577143,0,89
+5,14:28:40.645,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.457000s,263,219,0.832700,201.000000,240.000000,0.837500,0,89
+6,14:28:41.508,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.377000s,219,219,1.000000,200.000000,200.000000,1.000000,0,89
+7,14:28:42.859,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.634000s,362,226,0.624309,207.000000,330.000000,0.627273,0,67
+8,14:28:43.892,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.596000s,340,218,0.641176,200.000000,310.000000,0.645161,0,67
+9,14:28:44.725,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.539000s,307,224,0.729642,204.000000,280.000000,0.728571,0,56
+10,14:28:45.597,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.575000s,329,222,0.674772,204.000000,300.000000,0.680000,0,56
+11,14:28:46.819,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.599000s,340,217,0.638235,201.000000,310.000000,0.648387,0,78
+12,14:28:47.762,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.401000s,230,222,0.965217,203.000000,210.000000,0.966667,0,78
+13,14:28:48.802,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.657000s,373,222,0.595174,205.000000,340.000000,0.602941,0,45
+14,14:28:49.957,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.678000s,384,224,0.583333,207.000000,350.000000,0.591429,0,100
+15,14:28:50.918,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.576000s,329,219,0.665653,200.000000,300.000000,0.666667,0,89
+16,14:28:52.150,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.534000s,307,228,0.742671,208.000000,280.000000,0.742857,0,89
+17,14:28:53.005,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.519000s,296,226,0.763514,208.000000,270.000000,0.770370,0,78
+18,14:28:53.485,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.381000s,219,218,0.995434,200.000000,200.000000,1.000000,0,45
+19,14:35:11.362,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.398000s,230,223,0.969565,205.000000,210.000000,0.976190,0,100
+20,14:35:12.954,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.954000s,417,294,0.705036,270.000000,380.000000,0.710526,0,80
+21,14:35:13.456,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.298000s,173,147,0.849711,136.000000,158.000000,0.860759,0,111
+22,14:35:14.211,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.435000s,252,224,0.888889,206.000000,230.000000,0.895652,0,100
+23,14:35:15.560,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.440000s,252,222,0.880952,202.000000,230.000000,0.878261,0,100
+24,14:35:16.139,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.400000s,230,220,0.956522,201.000000,210.000000,0.957143,0,94
+25,14:35:16.760,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.442000s,247,218,0.882591,200.000000,225.000000,0.888889,0,89
+26,14:35:17.353,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.441000s,252,229,0.908730,208.000000,230.000000,0.904348,0,78
+27,14:35:18.168,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.418000s,241,223,0.925311,203.000000,220.000000,0.922727,0,67
+28,14:35:19.555,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.778000s,439,262,0.596811,240.000000,400.000000,0.600000,0,78
+29,14:35:20.286,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.479000s,274,184,0.671533,168.000000,250.000000,0.672000,0,133
+30,14:35:21.139,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.641000s,362,227,0.627072,207.000000,330.000000,0.627273,0,111
+31,14:35:22.618,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.879000s,494,220,0.445344,203.000000,450.000000,0.451111,0,89
+32,14:35:23.637,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.737000s,417,220,0.527578,201.000000,380.000000,0.528947,0,111
+33,14:35:24.468,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.559000s,318,220,0.691824,201.000000,290.000000,0.693103,0,67
+34,14:35:25.534,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.637000s,362,220,0.607735,200.000000,330.000000,0.606061,0,133
+35,14:35:26.733,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.937000s,527,222,0.421252,203.000000,480.000000,0.422917,0,133
+36,14:35:27.558,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.621000s,351,220,0.626781,204.000000,320.000000,0.637500,0,100
+37,14:35:28.651,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.436000s,252,220,0.873016,201.000000,230.000000,0.873913,0,133
+38,14:35:29.611,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.701000s,395,223,0.564557,205.000000,360.000000,0.569444,0,133
+39,14:35:30.500,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.718000s,406,229,0.564039,209.000000,370.000000,0.564865,0,78
+40,14:35:31.099,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.420000s,241,218,0.904564,200.000000,220.000000,0.909091,0,89
+41,14:35:31.830,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.480000s,274,216,0.788321,200.000000,250.000000,0.800000,0,133
+42,14:35:32.600,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.618000s,351,222,0.632479,202.000000,320.000000,0.631250,0,67
+43,14:35:33.666,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.840000s,472,225,0.476695,206.000000,430.000000,0.479070,0,122
+44,14:35:34.824,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.737000s,417,220,0.527578,201.000000,380.000000,0.528947,0,67
+45,14:35:35.453,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.378000s,219,219,1.000000,200.000000,200.000000,1.000000,0,133
+46,14:35:36.175,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.462000s,263,219,0.832700,201.000000,240.000000,0.837500,0,133
+47,14:35:37.119,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.701000s,395,227,0.574684,209.000000,360.000000,0.580556,0,122
+48,14:35:38.398,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.758000s,428,225,0.525701,206.000000,390.000000,0.528205,0,133
+49,14:35:39.154,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.559000s,318,225,0.707547,206.000000,290.000000,0.710345,0,100
+50,14:35:40.129,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.497000s,285,222,0.778947,203.000000,260.000000,0.780769,0,78
+51,14:35:40.732,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.401000s,230,222,0.965217,202.000000,210.000000,0.961905,0,100
+52,14:35:41.585,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.559000s,318,223,0.701258,202.000000,290.000000,0.696552,0,89
+53,14:35:42.701,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.477000s,274,220,0.802920,200.000000,250.000000,0.800000,0,100
+54,14:35:43.958,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.658000s,373,223,0.597855,206.000000,340.000000,0.605882,0,111
+55,14:35:44.663,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.537000s,307,228,0.742671,209.000000,280.000000,0.746429,0,23
+56,14:35:45.586,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.479000s,274,219,0.799270,200.000000,250.000000,0.800000,0,89
+57,14:35:46.645,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.456000s,263,219,0.832700,200.000000,240.000000,0.833333,0,89
+58,14:35:47.162,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.399000s,230,226,0.982609,207.000000,210.000000,0.985714,0,56
+59,14:35:48.283,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.637000s,362,219,0.604972,202.000000,330.000000,0.612121,0,78
+60,14:35:49.303,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.537000s,307,222,0.723127,203.000000,280.000000,0.725000,0,45
+61,14:35:50.301,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.418000s,241,222,0.921162,202.000000,220.000000,0.918182,0,89
+62,14:35:51.743,Quaker Bot Long Strafes,Alcove_Tracking_Weapon,0.760000s,428,228,0.532710,209.000000,390.000000,0.535897,0,100
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Alcove_Tracking_Weapon,19753,13775,12617.0,18013.0,
+Alcove Tracking Effect Helper,0,0,0.0,0.0,
+
+Kills:,62
+Deaths:,0
+Fight Time:,34.812
+Time Remaining:,0.0
+Avg TTK:,0.967325
+Damage Done:,12617.0
+Total Overshots:,5613
+Damage Taken:,0.0
+Hit Count:,13775
+Miss Count:,5978
+Midairs:,310
+Midaired:,0
+Directs:,1158
+Directed:,0
+Reloads:,0
+Distance Traveled:,177.851059
+MBS Points:,0.0
+Score:,12617.0
+Scenario:,Target Switching 360
+Hash:,4330df31dac064ed7bd5b72602aabd69
+Game Version:,3.9.2.2026-05-26-13-20-48-24ad9c8a7fe5
+Challenge Start:,14:28:35.211
+Pause Count:,1
+Pause Duration:,377
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,374.527863
+Resolution Scale:,100.0

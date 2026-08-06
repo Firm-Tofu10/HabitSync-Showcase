@@ -1,0 +1,56 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,18:04:23.138,air1_close_long,Track Master 100,17.738001s,1775,1000,0.563380,1000.000000,1775.000000,0.563380,0,25
+2,18:04:45.878,air1_far_long,Track Master 100,22.480001s,2081,1000,0.480538,1000.000000,2081.000000,0.480538,0,25
+3,18:05:12.898,air_close_short,Track Master 100,26.782001s,2436,1000,0.410509,1000.000000,2436.000000,0.410509,0,22
+4,18:05:46.348,air1_far_short,Track Master 100,30.557001s,3057,1000,0.327118,1000.000000,3057.000000,0.327118,0,25
+5,18:06:14.772,air1F_close_long,Track Master 100,28.163002s,2612,1000,0.382848,1000.000000,2612.000000,0.382848,0,25
+6,18:06:47.506,air1F_far_long,Track Master 100,32.475002s,3026,1000,0.330469,1000.000000,3026.000000,0.330469,0,25
+7,18:07:22.058,air1F_close_short,Track Master 100,32.107002s,3212,1000,0.311332,1000.000000,3212.000000,0.311332,0,25
+8,18:07:59.011,air1F_far_short,Track Master 100,36.945004s,3473,1000,0.287935,1000.000000,3473.000000,0.287935,0,0
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,21672,8000,8000.0,21672.0,
+
+Kills:,8
+Deaths:,0
+Fight Time:,227.246994
+Time Remaining:,0.0
+Avg TTK:,29.293081
+Damage Done:,8000.0
+Total Overshots:,172
+Damage Taken:,0.0
+Hit Count:,8000
+Miss Count:,13672
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,226489.71875
+MBS Points:,57.38522
+Score:,63.039658
+Scenario:,Air Dodge
+Hash:,5ddd76a87fe959748ace46130e696c77
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,18:04:04.660
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,432.986206
+Resolution Scale:,100.0

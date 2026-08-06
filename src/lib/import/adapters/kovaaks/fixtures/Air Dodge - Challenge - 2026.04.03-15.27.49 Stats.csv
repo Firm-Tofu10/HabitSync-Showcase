@@ -1,0 +1,55 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,15:24:12.819,air1_close_long,Track Master 100,22.089001s,2210,1000,0.452489,1000.000000,2210.000000,0.452489,0,22
+2,15:24:37.623,air1_far_long,Track Master 100,22.400002s,2204,1000,0.453721,1000.000000,2204.000000,0.453721,0,20
+3,15:25:05.512,air_close_short,Track Master 100,25.255001s,2471,1000,0.404694,1000.000000,2471.000000,0.404694,0,23
+4,15:25:43.293,air1_far_short,Track Master 100,37.364002s,3366,1000,0.297089,1000.000000,3366.000000,0.297089,0,21
+5,15:26:11.824,air1F_close_long,Track Master 100,26.041000s,2490,1000,0.401606,1000.000000,2490.000000,0.401606,0,19
+6,15:26:43.219,air1F_far_long,Track Master 100,28.845001s,2780,1000,0.359712,1000.000000,2780.000000,0.359712,0,19
+7,15:27:17.822,air1F_close_short,Track Master 100,32.118000s,3148,1000,0.317662,1000.000000,3148.000000,0.317662,0,19
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,21571,7739,7739.0,21571.0,
+
+Kills:,7
+Deaths:,0
+Fight Time:,194.112
+Time Remaining:,0.0
+Avg TTK:,34.283588
+Damage Done:,7739.0
+Total Overshots:,143
+Damage Taken:,0.0
+Hit Count:,7739
+Miss Count:,13832
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,183146.34375
+MBS Points:,32.832466
+Score:,32.832466
+Scenario:,Air Dodge
+Hash:,5ddd76a87fe959748ace46130e696c77
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,15:23:49.861
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,0.6
+Crosshair Color:,010101FF
+Resolution:,2560x1440
+Avg FPS:,432.406006
+Resolution Scale:,100.0

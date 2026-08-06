@@ -1,0 +1,251 @@
+/* Shared app navigation, page headers, and workflow shells */
+
+.app-brand {
+  display: inline-block;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--foreground);
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.app-brand__accent {
+  color: var(--accent);
+}
+
+.app-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.app-breadcrumb__separator {
+  color: var(--muted-foreground);
+  margin: 0 4px;
+}
+
+.app-breadcrumb__link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.app-breadcrumb__current {
+  color: var(--muted-foreground);
+}
+
+.app-back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.app-page-shell {
+  padding: 20px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.app-page-shell--dashboard {
+  max-width: 1680px;
+}
+
+.app-page-shell--goals {
+  max-width: 960px;
+}
+
+.app-page-shell__back {
+  margin-bottom: 4px;
+}
+
+.app-page-shell__breadcrumb {
+  margin-bottom: 4px;
+}
+
+.app-page-header {
+  margin-bottom: 24px;
+}
+
+.app-page-header__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.app-page-header__title {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.app-page-header__description {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+
+.app-page-header__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.app-top-nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.app-top-nav__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.app-top-nav__link--active {
+  color: #fff;
+  background: var(--accent);
+  border: none;
+}
+
+.app-top-nav__link--inactive {
+  color: var(--foreground);
+  background: transparent;
+  border: 1px solid var(--border);
+}
+
+.habit-shell-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-muted);
+}
+
+.habit-shell-header__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.habit-shell-header__links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.habit-mobile-nav {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.habit-mobile-nav__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  white-space: nowrap;
+  flex: 0 0 auto;
+  font-size: 14;
+  text-decoration: none;
+}
+
+.presentation-guided-empty {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px dashed var(--border);
+  background: var(--surface-muted);
+}
+
+.presentation-guided-empty__title {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.presentation-guided-empty__message {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+
+.presentation-guided-empty__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.presentation-error-state {
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--error-surface);
+  border: 1px solid var(--error-border);
+}
+
+.presentation-error-state__retry {
+  margin-top: 10px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 767px) {
+  .app-page-shell {
+    padding: 16px;
+  }
+
+  .habit-main {
+    padding: 16px !important;
+  }
+
+  .app-page-header__title {
+    font-size: 24px;
+  }
+
+  .habit-shell-header {
+    padding: 14px 16px;
+  }
+}

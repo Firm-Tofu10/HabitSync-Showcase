@@ -1,0 +1,62 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,00:02:29.328,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+2,00:02:36.417,target_decay,pistol,6.034000s,5,1,0.200000,25.000000,250.000000,0.100000,0,0
+3,00:02:50.895,target_decay,pistol,13.495001s,6,1,0.166667,25.000000,300.000000,0.083333,0,0
+4,00:02:51.776,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+5,00:02:52.640,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+6,00:02:54.296,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+7,00:02:55.091,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+8,00:03:00.393,target_decay,pistol,4.528000s,4,1,0.250000,25.000000,200.000000,0.125000,0,0
+9,00:03:01.274,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+10,00:03:05.723,target_decay,pistol,3.521000s,4,1,0.250000,25.000000,200.000000,0.125000,0,0
+11,00:03:09.166,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+12,00:03:16.263,target_decay,pistol,3.645000s,5,1,0.200000,25.000000,250.000000,0.100000,0,0
+13,00:03:21.601,target_decay,pistol,0.828000s,2,1,0.500000,25.000000,100.000000,0.250000,0,0
+14,00:03:24.190,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+pistol,36,14,350.0,1800.0,
+
+Kills:,14
+Deaths:,0
+Fight Time:,32.050999
+Time Remaining:,0.0
+Avg TTK:,4.284343
+Damage Done:,350.0
+Total Overshots:,0
+Damage Taken:,0.0
+Hit Count:,14
+Miss Count:,22
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,544.444458
+Scenario:,Reflex Flick - Fair
+Hash:,a51ec6c2d75ccb78bdb0d20bf4ce9cb7
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,00:02:28.535
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,349.51181
+Resolution Scale:,100.0

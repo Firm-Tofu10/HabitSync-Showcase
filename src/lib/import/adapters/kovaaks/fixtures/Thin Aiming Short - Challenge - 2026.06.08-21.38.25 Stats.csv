@@ -1,0 +1,51 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,21:37:38.876,Thin short strafe,Track Master 100,12.928000s,1294,200,0.154560,200.000000,1294.000000,0.154560,0,19
+2,21:38:00.916,Thin short strafe,Track Master 100,19.531000s,1944,200,0.102881,200.000000,1944.000000,0.102881,0,25
+3,21:38:20.654,Thin short strafe,Track Master 100,19.524000s,1779,200,0.112423,200.000000,1779.000000,0.112423,0,20
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,5265,631,631.0,5265.0,
+
+Kills:,3
+Deaths:,0
+Fight Time:,51.983002
+Time Remaining:,0.0
+Avg TTK:,19.992647
+Damage Done:,631.0
+Total Overshots:,64
+Damage Taken:,0.0
+Hit Count:,631
+Miss Count:,4634
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,631.0
+Scenario:,Thin Aiming Short
+Hash:,5c68f0ed9712d090331301c103e843f3
+Game Version:,3.9.2.2026-05-26-13-20-48-24ad9c8a7fe5
+Challenge Start:,21:37:25.170
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,406.816254
+Resolution Scale:,100.0

@@ -1,0 +1,55 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,00:09:54.409,air1_close_long,Track Master 100,19.467001s,1948,1000,0.513347,1000.000000,1948.000000,0.513347,0,18
+2,00:10:19.656,air1_far_long,Track Master 100,22.208000s,2222,1000,0.450045,1000.000000,2222.000000,0.450045,0,25
+3,00:10:47.547,air_close_short,Track Master 100,27.643002s,2556,1000,0.391236,1000.000000,2556.000000,0.391236,0,23
+4,00:11:29.028,air1_far_short,Track Master 100,38.503002s,3849,1000,0.259808,1000.000000,3849.000000,0.259808,0,25
+5,00:12:04.625,air1F_close_long,Track Master 100,35.335003s,3092,1000,0.323415,1000.000000,3092.000000,0.323415,0,25
+6,00:12:37.335,air1F_far_long,Track Master 100,32.458000s,2998,1000,0.333556,1000.000000,2998.000000,0.333556,0,24
+7,00:13:15.794,air1F_close_short,Track Master 100,35.540001s,3555,1000,0.281294,1000.000000,3555.000000,0.281294,0,21
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,21798,7373,7373.0,21798.0,
+
+Kills:,7
+Deaths:,0
+Fight Time:,211.154007
+Time Remaining:,0.0
+Avg TTK:,34.282734
+Damage Done:,7373.0
+Total Overshots:,161
+Damage Taken:,0.0
+Hit Count:,7373
+Miss Count:,14425
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,224711.46875
+MBS Points:,58.750221
+Score:,58.750221
+Scenario:,Air Dodge
+Hash:,5ddd76a87fe959748ace46130e696c77
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,00:09:33.861
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,373.724152
+Resolution Scale:,100.0

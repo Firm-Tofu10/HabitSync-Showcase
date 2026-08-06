@@ -1,0 +1,55 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,22:22:00.532,air1_close_long,Track Master 100,21.309002s,2132,1000,0.469043,1000.000000,2132.000000,0.469043,0,24
+2,22:22:29.954,air1_far_long,Track Master 100,27.507002s,2752,1000,0.363372,1000.000000,2752.000000,0.363372,0,23
+3,22:22:56.632,air_close_short,Track Master 100,23.819000s,2383,1000,0.419639,1000.000000,2383.000000,0.419639,0,25
+4,22:25:11.927,air1_far_short,Track Master 100,135.089005s,3090,1000,0.323625,1000.000000,3090.000000,0.323625,0,19
+5,22:25:55.946,air1F_close_long,Track Master 100,26.847002s,2686,1000,0.372301,1000.000000,2686.000000,0.372301,0,21
+6,22:26:27.285,air1F_far_long,Track Master 100,28.706001s,2872,1000,0.348189,1000.000000,2872.000000,0.348189,0,25
+7,22:27:00.877,air1F_close_short,Track Master 100,33.331001s,3108,1000,0.321750,1000.000000,3108.000000,0.321750,0,25
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,22208,7948,7948.0,22208.0,
+
+Kills:,7
+Deaths:,0
+Fight Time:,296.608002
+Time Remaining:,0.0
+Avg TTK:,34.282436
+Damage Done:,7948.0
+Total Overshots:,162
+Damage Taken:,0.0
+Hit Count:,7948
+Miss Count:,14260
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,219826.9375
+MBS Points:,59.78183
+Score:,59.78183
+Scenario:,Air Dodge
+Hash:,5ddd76a87fe959748ace46130e696c77
+Game Version:,3.9.1.2026-05-06-17-06-54-4967be094932
+Challenge Start:,22:21:38.537
+Pause Count:,2
+Pause Duration:,116
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,424.915619
+Resolution Scale:,100.0

@@ -1,0 +1,54 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,22:20:24.669,Thin very long strafe,Track Master 100,7.457000s,747,200,0.267738,200.000000,747.000000,0.267738,0,23
+2,22:20:34.184,Thin very long strafe,Track Master 100,7.189000s,720,200,0.277778,200.000000,720.000000,0.277778,0,22
+3,22:20:41.822,Thin very long strafe,Track Master 100,5.019000s,503,200,0.397614,200.000000,503.000000,0.397614,0,21
+4,22:20:52.085,Thin very long strafe,Track Master 100,7.712000s,769,200,0.260078,200.000000,769.000000,0.260078,0,20
+5,22:21:00.838,Thin very long strafe,Track Master 100,6.208000s,622,200,0.321543,200.000000,622.000000,0.321543,0,19
+6,22:21:09.007,Thin very long strafe,Track Master 100,5.727000s,574,200,0.348432,200.000000,574.000000,0.348432,0,20
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,4391,1346,1346.0,4391.0,
+
+Kills:,6
+Deaths:,0
+Fight Time:,39.312
+Time Remaining:,0.0
+Avg TTK:,9.996747
+Damage Done:,1346.0
+Total Overshots:,125
+Damage Taken:,0.0
+Hit Count:,1346
+Miss Count:,3045
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,1346.0
+Scenario:,Thin Aiming Long
+Hash:,3a5aabeed03bd10e4d437104ff1b425b
+Game Version:,3.9.1.2026-05-06-17-06-54-4967be094932
+Challenge Start:,22:20:15.874
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,424.788177
+Resolution Scale:,100.0

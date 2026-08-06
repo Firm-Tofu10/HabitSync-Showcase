@@ -1,0 +1,79 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,02:38:01.280,Regenerating Pokeball,Poke-Drill,0.906000s,16,16,1.000000,3.200001,3.200001,1.000000,0,4
+2,02:38:02.060,Regenerating Pokeball,Poke-Drill,0.058000s,7,7,1.000000,1.400000,1.400000,1.000000,0,3
+3,02:38:03.001,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,7
+4,02:38:03.875,Regenerating Pokeball,Poke-Drill,0.068000s,8,8,1.000000,1.600000,1.600000,1.000000,0,5
+5,02:38:04.879,Regenerating Pokeball,Poke-Drill,0.078000s,9,9,1.000000,1.800000,1.800000,1.000000,0,5
+6,02:38:05.807,Regenerating Pokeball,Poke-Drill,0.060000s,7,7,1.000000,1.400000,1.400000,1.000000,0,8
+7,02:38:06.660,Regenerating Pokeball,Poke-Drill,0.050000s,6,6,1.000000,1.200000,1.200000,1.000000,0,9
+8,02:38:07.573,Regenerating Pokeball,Poke-Drill,0.087000s,10,10,1.000000,2.000000,2.000000,1.000000,0,4
+9,02:38:08.306,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+10,02:38:09.454,Regenerating Pokeball,Poke-Drill,0.060000s,7,7,1.000000,1.400000,1.400000,1.000000,0,3
+11,02:38:10.273,Regenerating Pokeball,Poke-Drill,0.057000s,7,7,1.000000,1.400000,1.400000,1.000000,0,4
+12,02:38:11.061,Regenerating Pokeball,Poke-Drill,0.059000s,7,7,1.000000,1.400000,1.400000,1.000000,0,3
+13,02:38:12.185,Regenerating Pokeball,Poke-Drill,0.416000s,22,8,0.363636,1.600000,4.400000,0.363636,0,5
+14,02:38:13.128,Regenerating Pokeball,Poke-Drill,0.098000s,11,11,1.000000,2.200000,2.200000,1.000000,0,0
+15,02:38:14.046,Regenerating Pokeball,Poke-Drill,0.080000s,9,9,1.000000,1.800000,1.800000,1.000000,0,2
+16,02:38:14.827,Regenerating Pokeball,Poke-Drill,0.048000s,6,6,1.000000,1.200000,1.200000,1.000000,0,7
+17,02:38:15.580,Regenerating Pokeball,Poke-Drill,0.069000s,8,8,1.000000,1.600000,1.600000,1.000000,0,5
+18,02:38:16.503,Regenerating Pokeball,Poke-Drill,0.051000s,6,6,1.000000,1.200000,1.200000,1.000000,0,5
+19,02:38:17.249,Regenerating Pokeball,Poke-Drill,0.069000s,8,8,1.000000,1.600000,1.600000,1.000000,0,2
+20,02:38:17.830,Regenerating Pokeball,Poke-Drill,0.088000s,10,10,1.000000,2.000000,2.000000,1.000000,0,0
+21,02:38:18.666,Regenerating Pokeball,Poke-Drill,0.060000s,7,7,1.000000,1.400000,1.400000,1.000000,0,4
+22,02:38:19.549,Regenerating Pokeball,Poke-Drill,0.068000s,8,8,1.000000,1.600000,1.600000,1.000000,0,2
+23,02:38:21.532,Regenerating Pokeball,Poke-Drill,1.040000s,16,16,1.000000,3.200001,3.200001,1.000000,0,7
+24,02:38:22.409,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,4
+25,02:38:23.507,Regenerating Pokeball,Poke-Drill,0.327000s,16,8,0.500000,1.600000,3.200001,0.500000,0,8
+26,02:38:24.270,Regenerating Pokeball,Poke-Drill,0.077000s,9,9,1.000000,1.800000,1.800000,1.000000,0,4
+27,02:38:24.836,Regenerating Pokeball,Poke-Drill,0.090000s,10,10,1.000000,2.000000,2.000000,1.000000,0,0
+28,02:38:25.515,Regenerating Pokeball,Poke-Drill,0.049000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+29,02:38:26.319,Regenerating Pokeball,Poke-Drill,0.050000s,6,6,1.000000,1.200000,1.200000,1.000000,0,6
+30,02:38:27.749,Regenerating Pokeball,Poke-Drill,0.979000s,16,16,1.000000,3.200001,3.200001,1.000000,0,2
+31,02:38:29.278,Regenerating Pokeball,Poke-Drill,0.897000s,24,24,1.000000,4.800000,4.800000,1.000000,0,5
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Poke-Drill,300,278,55.60014,60.000156,
+
+Kills:,31
+Deaths:,0
+Fight Time:,6.185
+Time Remaining:,0.0
+Avg TTK:,0.96693
+Damage Done:,55.60014
+Total Overshots:,134
+Damage Taken:,0.0
+Hit Count:,278
+Miss Count:,22
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,31.0
+Scenario:,Pokeball Frenzy Auto Small
+Hash:,1556a65450b99f19a2a4708a14c34969
+Game Version:,3.9.3.2026-06-23-13-58-40-a7bf73e9e74a
+Challenge Start:,02:37:59.300
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,463.722626
+Resolution Scale:,100.0

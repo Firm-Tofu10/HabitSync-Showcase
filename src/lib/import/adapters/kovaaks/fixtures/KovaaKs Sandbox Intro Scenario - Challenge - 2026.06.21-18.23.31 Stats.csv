@@ -1,0 +1,90 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,18:22:36.334,Quaker Bot Long Strafes,Full auto,4.397000s,45,35,0.777778,70.000000,180.000000,0.388889,0,1
+2,18:22:36.975,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+3,18:22:37.789,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+4,18:22:38.524,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+5,18:22:39.248,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+6,18:22:40.007,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+7,18:22:40.761,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+8,18:22:46.184,Quaker Bot Long Strafes,Full auto,4.599000s,47,35,0.744681,70.000000,188.000000,0.372340,0,1
+9,18:22:46.657,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,1
+10,18:22:47.353,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+11,18:22:47.998,target_low,Full auto,0.001000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+12,18:22:48.666,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+13,18:22:49.388,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+14,18:22:50.116,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+15,18:22:55.184,Quaker Bot Long Strafes,Full auto,4.300000s,44,35,0.795455,70.000000,176.000000,0.397727,0,1
+16,18:22:55.894,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+17,18:22:56.526,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+18,18:22:57.234,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+19,18:22:57.918,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+20,18:22:58.627,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+21,18:22:59.347,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+22,18:23:04.565,Quaker Bot Long Strafes,Full auto,4.499000s,46,35,0.760870,70.000000,184.000000,0.380435,0,1
+23,18:23:05.200,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+24,18:23:05.894,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+25,18:23:06.681,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+26,18:23:07.408,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+27,18:23:08.096,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+28,18:23:08.839,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+29,18:23:14.453,Quaker Bot Long Strafes,Full auto,4.696000s,48,35,0.729167,70.000000,192.000000,0.364583,0,2
+30,18:23:15.017,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+31,18:23:15.895,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+32,18:23:16.761,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+33,18:23:17.471,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+34,18:23:18.158,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+35,18:23:19.005,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+36,18:23:24.505,Quaker Bot Long Strafes,Full auto,4.699000s,48,35,0.729167,70.000000,192.000000,0.364583,0,1
+37,18:23:25.202,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+38,18:23:26.027,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+39,18:23:26.808,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+40,18:23:27.554,target,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+41,18:23:28.255,target_high,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+42,18:23:29.028,target_low,Full auto,0.000000s,1,1,1.000000,2.000000,4.000000,0.500000,0,0
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Full auto,331,256,512.0,1324.0,
+
+Kills:,42
+Deaths:,0
+Fight Time:,27.191
+Time Remaining:,0.0
+Avg TTK:,1.428189
+Damage Done:,512.0
+Total Overshots:,8
+Damage Taken:,0.0
+Hit Count:,256
+Miss Count:,75
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,3900.0
+Scenario:,KovaaKs Sandbox Intro Scenario
+Hash:,18505db399aaa604b7a65fa03ffa7490
+Game Version:,3.9.2.2026-05-26-13-20-48-24ad9c8a7fe5
+Challenge Start:,18:22:31.203
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,431.465576
+Resolution Scale:,100.0

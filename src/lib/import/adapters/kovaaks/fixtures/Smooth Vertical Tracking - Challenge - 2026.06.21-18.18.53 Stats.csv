@@ -1,0 +1,52 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,18:18:03.779,test2,Track Master 1002,9.445001s,190,96,0.505263,468.999908,1261.602173,0.371749,0,4
+2,18:18:16.042,test2,Track Master 1002,10.496000s,211,92,0.436019,469.000000,1401.042480,0.334751,0,4
+3,18:18:31.014,test2,Track Master 1002,13.049001s,262,107,0.408397,468.999908,1739.683228,0.269589,0,4
+4,18:18:46.492,test2,Track Master 1002,13.647000s,274,99,0.361314,468.999969,1819.363403,0.257782,0,4
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 1002,1049,454,2195.199219,6965.390137,
+
+Kills:,4
+Deaths:,0
+Fight Time:,46.637001
+Time Remaining:,0.0
+Avg TTK:,14.994452
+Damage Done:,2195.199219
+Total Overshots:,16
+Damage Taken:,0.0
+Hit Count:,454
+Miss Count:,595
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,68175.171875
+Scenario:,Smooth Vertical Tracking
+Hash:,ece83e4f56fa441652df69880e4da18d
+Game Version:,3.9.2.2026-05-26-13-20-48-24ad9c8a7fe5
+Challenge Start:,18:17:53.699
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,307.31366
+Resolution Scale:,100.0

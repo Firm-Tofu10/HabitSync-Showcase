@@ -1,0 +1,52 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,23:26:09.702,air1F_close_long,LG,10.285001s,105,69,0.657143,69.000000,105.000000,0.657143,0,2
+2,23:26:24.441,air1F_close_short,LG,12.362000s,126,69,0.547619,69.000000,126.000000,0.547619,0,2
+3,23:26:37.963,air1F_close_long,LG,11.078000s,113,69,0.610619,69.000000,113.000000,0.610619,0,2
+4,23:26:55.416,air1F_close_short,LG,15.033001s,153,69,0.450980,69.000000,153.000000,0.450980,0,2
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+LG,510,284,284.0,510.0,
+
+Kills:,4
+Deaths:,0
+Fight Time:,48.757999
+Time Remaining:,0.0
+Avg TTK:,14.994751
+Damage Done:,284.0
+Total Overshots:,8
+Damage Taken:,0.0
+Hit Count:,284
+Miss Count:,226
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,7.455353
+MBS Points:,0.0
+Score:,77556.0
+Scenario:,Air Tracking 180
+Hash:,0a2c538357c7034e12cd9f86521ae4a8
+Game Version:,3.9.2.2026-05-26-13-20-48-24ad9c8a7fe5
+Challenge Start:,23:25:58.818
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,CSGO
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,400.740234
+Resolution Scale:,100.0

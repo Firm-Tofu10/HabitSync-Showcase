@@ -1,0 +1,59 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,14:10:45.657,Quaker SS 0306 VSS,LG,4.494000s,87,34,0.390805,204.000000,522.000000,0.390805,0,5
+2,14:10:50.376,Quaker SMS 02507,LG,3.708000s,72,34,0.472222,204.000000,432.000000,0.472222,0,4
+3,14:10:55.449,Quaker MS 0407,LG,4.288000s,83,34,0.409639,204.000000,498.000000,0.409639,0,5
+4,14:11:00.732,Quaker LS M,LG,4.284000s,83,34,0.409639,204.000000,498.000000,0.409639,0,5
+5,14:11:06.240,Quaker LS C,LG,4.919000s,93,34,0.365591,204.000000,558.000000,0.365591,0,4
+6,14:11:11.368,Quaker LS SS 0205,LG,4.024000s,78,34,0.435897,204.000000,468.000000,0.435897,0,4
+7,14:11:17.791,Quaker SS 0306,LG,5.538000s,107,34,0.317757,204.000000,642.000000,0.317757,0,4
+8,14:11:23.548,Quaker SS 0205,LG,5.069000s,98,34,0.346939,204.000000,588.000000,0.346939,0,3
+9,14:11:29.028,Quaker SMS VSS,LG,4.706000s,91,34,0.373626,204.000000,546.000000,0.373626,0,4
+10,14:11:33.768,Quaker MS SS 0205,LG,4.023000s,78,34,0.435897,204.000000,468.000000,0.435897,0,4
+11,14:11:39.419,Quaker LS SS 0205,LG,4.966000s,96,34,0.354167,204.000000,576.000000,0.354167,0,4
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+LG,968,374,2244.0,5808.0,
+
+Kills:,11
+Deaths:,0
+Fight Time:,50.019001
+Time Remaining:,0.0
+Avg TTK:,5.453359
+Damage Done:,2244.0
+Total Overshots:,46
+Damage Taken:,0.0
+Hit Count:,374
+Miss Count:,594
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,9881.954102
+MBS Points:,0.0
+Score:,8708.390625
+Scenario:,Movement Tracking
+Hash:,8d75a782571a7f2c9f08732eb6e0373d
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,14:10:39.968
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,0.6
+Crosshair Color:,010101FF
+Resolution:,2560x1440
+Avg FPS:,323.520386
+Resolution Scale:,100.0

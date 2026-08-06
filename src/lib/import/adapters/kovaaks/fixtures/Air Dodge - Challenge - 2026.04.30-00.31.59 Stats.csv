@@ -1,0 +1,56 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,00:28:38.725,air1_close_long,Track Master 100,18.728001s,1874,1000,0.533618,1000.000000,1874.000000,0.533618,0,24
+2,00:29:02.478,air1_far_long,Track Master 100,21.535002s,2155,1000,0.464037,1000.000000,2155.000000,0.464037,0,21
+3,00:29:29.608,air_close_short,Track Master 100,24.538002s,2455,1000,0.407332,1000.000000,2455.000000,0.407332,0,25
+4,00:29:58.209,air1_far_short,Track Master 100,28.373001s,2637,1000,0.379219,1000.000000,2637.000000,0.379219,0,21
+5,00:30:23.664,air1F_close_long,Track Master 100,23.199001s,2321,1000,0.430849,1000.000000,2321.000000,0.430849,0,25
+6,00:30:54.591,air1F_far_long,Track Master 100,28.650002s,2866,1000,0.348918,1000.000000,2866.000000,0.348918,0,23
+7,00:31:24.091,air1F_close_short,Track Master 100,27.099001s,2711,1000,0.368868,1000.000000,2711.000000,0.368868,0,22
+8,00:31:59.384,air1F_far_short,Track Master 100,33.389000s,3340,1000,0.299401,1000.000000,3340.000000,0.299401,0,0
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,20359,8000,8000.0,20359.0,
+
+Kills:,8
+Deaths:,0
+Fight Time:,205.511002
+Time Remaining:,0.0
+Avg TTK:,27.512667
+Damage Done:,8000.0
+Total Overshots:,161
+Damage Taken:,0.0
+Hit Count:,8000
+Miss Count:,12359
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,194775.34375
+MBS Points:,57.008762
+Score:,76.906403
+Scenario:,Air Dodge
+Hash:,5ddd76a87fe959748ace46130e696c77
+Game Version:,3.9.0.2026-04-27-18-43-07-15870d84c21e
+Challenge Start:,00:28:19.276
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,412.341888
+Resolution Scale:,100.0

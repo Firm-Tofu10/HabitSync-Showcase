@@ -1,0 +1,11 @@
+-- Seed standard Aim Training metrics for an existing habit.
+--
+-- Prerequisites:
+-- 1. Create a habit in the app (e.g. name: "Aim Training").
+-- 2. Copy the habit UUID from Supabase or the app.
+-- 3. Run in the Supabase SQL editor (authenticated as the habit owner):
+--
+--   SELECT public.seed_aim_training_metrics('YOUR_HABIT_UUID_HERE');
+--
+-- Metrics created (if missing):
+--   Accuracy, Score, Kills, Misses, Targets

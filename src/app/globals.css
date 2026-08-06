@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@import "./dashboard-layout.css";
+@import "./app-navigation.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --accent: #0070f3;
+  --border: #cccccc;
+  --muted-foreground: #555555;
+  --surface: #ffffff;
+  --surface-muted: #f5f5f5;
+  --success-surface: #e6f4ea;
+  --success-border: #b7dfb9;
+  --success-foreground: #15803d;
+  --error-surface: #fdecea;
+  --error-border: #f5c2c0;
+  --error-foreground: #b42318;
+  --destructive: #b42318;
+  --warning-foreground: #8a6d00;
+  --button-disabled: #cccccc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --accent: #3291ff;
+    --border: #3a3a3a;
+    --muted-foreground: #b3b3b3;
+    --surface: #141414;
+    --surface-muted: #1f1f1f;
+    --success-surface: #122418;
+    --success-border: #2d6a4f;
+    --error-surface: #2a1515;
+    --error-border: #7a3030;
+    --error-foreground: #ff9c9c;
+    --success-foreground: #86efac;
+    --destructive: #ff9c9c;
+    --warning-foreground: #ffd666;
+    --button-disabled: #4a4a4a;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes habitsync-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .habit-sidebar {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .habit-shell-header__mobile {
+    display: none;
+  }
+}
+

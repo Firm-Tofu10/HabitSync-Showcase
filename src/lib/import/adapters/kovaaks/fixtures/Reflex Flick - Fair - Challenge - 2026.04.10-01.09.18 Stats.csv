@@ -1,0 +1,73 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,01:08:19.713,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+2,01:08:22.319,target_decay,pistol,1.676000s,2,1,0.500000,25.000000,100.000000,0.250000,0,0
+3,01:08:24.006,target_decay,pistol,0.687000s,2,1,0.500000,25.000000,100.000000,0.250000,0,0
+4,01:08:34.764,target_decay,pistol,9.966001s,8,1,0.125000,25.000000,400.000000,0.062500,0,0
+5,01:08:35.661,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+6,01:08:38.323,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+7,01:08:39.238,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+8,01:08:40.102,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+9,01:08:40.878,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+10,01:08:41.626,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+11,01:08:43.331,target_decay,pistol,0.850000s,2,1,0.500000,25.000000,100.000000,0.250000,0,0
+12,01:08:44.178,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+13,01:08:48.588,target_decay,pistol,3.526000s,3,1,0.333333,25.000000,150.000000,0.166667,0,0
+14,01:08:49.441,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+15,01:08:51.892,target_decay,pistol,1.492000s,2,1,0.500000,25.000000,100.000000,0.250000,0,0
+16,01:08:52.594,target_decay,pistol,0.001000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+17,01:08:55.223,target_decay,pistol,0.999000s,3,1,0.333333,25.000000,150.000000,0.166667,0,0
+18,01:08:55.978,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+19,01:08:56.744,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+20,01:09:01.835,target_decay,pistol,2.487000s,2,1,0.500000,25.000000,100.000000,0.250000,0,0
+21,01:09:04.385,target_decay,pistol,1.780000s,2,1,0.500000,25.000000,100.000000,0.250000,0,0
+22,01:09:07.766,target_decay,pistol,2.573000s,4,1,0.250000,25.000000,200.000000,0.125000,0,0
+23,01:09:12.175,target_decay,pistol,3.624000s,4,1,0.250000,25.000000,200.000000,0.125000,0,0
+24,01:09:16.574,target_decay,pistol,0.000000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+25,01:09:17.343,target_decay,pistol,0.001000s,1,1,1.000000,25.000000,50.000000,0.500000,0,0
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+pistol,48,25,625.0,2400.0,
+
+Kills:,25
+Deaths:,0
+Fight Time:,29.662001
+Time Remaining:,0.0
+Avg TTK:,2.399876
+Damage Done:,625.0
+Total Overshots:,0
+Damage Taken:,0.0
+Hit Count:,25
+Miss Count:,23
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,1302.083252
+Scenario:,Reflex Flick - Fair
+Hash:,a51ec6c2d75ccb78bdb0d20bf4ce9cb7
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,01:08:18.741
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,333.767303
+Resolution Scale:,100.0

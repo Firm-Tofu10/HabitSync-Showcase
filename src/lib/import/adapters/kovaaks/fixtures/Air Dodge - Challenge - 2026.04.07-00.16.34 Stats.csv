@@ -1,0 +1,55 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,00:12:55.368,air1_close_long,Track Master 100,20.519001s,2053,1000,0.487092,1000.000000,2053.000000,0.487092,0,25
+2,00:13:19.511,air1_far_long,Track Master 100,23.901001s,2285,1000,0.437637,1000.000000,2285.000000,0.437637,0,23
+3,00:13:54.961,air_close_short,Track Master 100,32.657001s,3267,1000,0.306091,1000.000000,3267.000000,0.306091,0,20
+4,00:14:32.978,air1_far_short,Track Master 100,35.389000s,3540,1000,0.282486,1000.000000,3540.000000,0.282486,0,20
+5,00:15:04.745,air1F_close_long,Track Master 100,28.885002s,2860,1000,0.349650,1000.000000,2860.000000,0.349650,0,25
+6,00:15:33.219,air1F_far_long,Track Master 100,28.236002s,2571,1000,0.388954,1000.000000,2571.000000,0.388954,0,22
+7,00:16:04.788,air1F_close_short,Track Master 100,28.829000s,2884,1000,0.346741,1000.000000,2884.000000,0.346741,0,25
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+Track Master 100,22164,7834,7834.0,22164.0,
+
+Kills:,7
+Deaths:,0
+Fight Time:,198.416
+Time Remaining:,0.0
+Avg TTK:,34.285339
+Damage Done:,7834.0
+Total Overshots:,160
+Damage Taken:,0.0
+Hit Count:,7834
+Miss Count:,14330
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,228358.90625
+MBS Points:,56.560028
+Score:,56.560028
+Scenario:,Air Dodge
+Hash:,5ddd76a87fe959748ace46130e696c77
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,00:12:34.121
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,1.0
+Crosshair Color:,000000FF
+Resolution:,2560x1440
+Avg FPS:,412.09201
+Resolution Scale:,100.0

@@ -1,0 +1,56 @@
+Kill #,Timestamp,Bot,Weapon,TTK,Shots,Hits,Accuracy,Damage Done,Damage Possible,Efficiency,Cheated,OverShots
+1,14:04:07.883,smooth_1,rsp_lg,6.928000s,694,435,0.626801,601.566711,1300.828125,0.462449,0,25
+2,14:04:19.086,smooth_2,rsp_lg,9.389001s,940,643,0.684043,1000.390076,1761.927979,0.567782,0,24
+3,14:04:38.169,smooth_3,rsp_lg,17.237001s,1725,790,0.457971,900.047363,3233.401123,0.278359,0,25
+4,14:04:49.758,smooth_4,rsp_lg,11.334001s,985,643,0.652792,1001.384827,1846.275513,0.542381,0,25
+5,14:05:03.252,smooth_5,rsp_lg,11.667001s,1168,507,0.434075,700.725403,2189.298096,0.320069,0,22
+6,14:05:15.144,smooth_6,rsp_lg,10.049001s,1006,348,0.345924,500.147675,1885.637695,0.265241,0,25
+7,14:05:23.172,smooth_7,rsp_lg,7.798000s,631,461,0.730586,700.020874,1182.741577,0.591863,0,21
+8,14:05:44.914,smooth_8,rsp_lg,20.148001s,2016,918,0.455357,1111.132324,3778.884033,0.294037,0,0
+
+Weapon,Shots,Hits,Damage Done,Damage Possible,,Sens Scale,Horiz Sens,Vert Sens,FOV,Hide Gun,Crosshair,Crosshair Scale,Crosshair Color,ADS Sens,ADS Zoom Scale,Avg Target Scale,Avg Time Dilation
+rsp_lg,9165,4745,6515.407227,17177.839844,
+
+Kills:,8
+Deaths:,0
+Fight Time:,94.550003
+Time Remaining:,0.0
+Avg TTK:,13.070802
+Damage Done:,6515.407227
+Total Overshots:,167
+Damage Taken:,0.0
+Hit Count:,4745
+Miss Count:,4420
+Midairs:,0
+Midaired:,0
+Directs:,0
+Directed:,0
+Reloads:,0
+Distance Traveled:,0.0
+MBS Points:,0.0
+Score:,105353.632812
+Scenario:,Smooth Tracking
+Hash:,b80b8ed03bc23b123e65f28caab6fb2e
+Game Version:,3.8.7.2026-03-03-13-18-29-7697ade12a30
+Challenge Start:,14:04:00.338
+Pause Count:,0
+Pause Duration:,0
+Avg Target Scale:,1.0
+Avg Time Dilation:,1.0
+
+Input Lag:,0
+Max FPS (config):,999.0
+Sens Scale:,CSGO
+Sens Increment:,0.345714
+Horiz Sens:,1.1
+Vert Sens:,1.1
+DPI:,400
+FOV:,103.0
+FOVScale:,Overwatch
+Hide Gun:,false
+Crosshair:,plus.png
+Crosshair Scale:,0.6
+Crosshair Color:,010101FF
+Resolution:,2560x1440
+Avg FPS:,357.256195
+Resolution Scale:,100.0
